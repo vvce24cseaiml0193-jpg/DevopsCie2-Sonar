@@ -21,12 +21,18 @@ public class Calculator {
         return a / b;
     }
 
-    // Intentionally introduced code smell
-    public boolean isPositive(int number) {
+    public int badMethod() {
+        String value = null;
+        return value.length();
+    }
+
+    public void unusedMethod() {
+        int unused = 100;
+    }
+
+    public boolean checkNumber(int number) {
         if (number > 0) {
             return true;
-        } else if (number < 0) {
-            return false;
         } else if (number > 0) {
             return true;
         } else {
@@ -34,16 +40,9 @@ public class Calculator {
         }
     }
 
-    // Intentionally introduced duplicate code
-    public boolean isPositiveAgain(int number) {
-        if (number > 0) {
-            return true;
-        } else if (number < 0) {
-            return false;
-        } else if (number > 0) {
-            return true;
-        } else {
-            return false;
+    public int infiniteLoop() {
+        while (true) {
+            // Intentional infinite loop
         }
     }
 }
