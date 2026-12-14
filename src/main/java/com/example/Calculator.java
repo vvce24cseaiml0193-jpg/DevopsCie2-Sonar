@@ -21,9 +21,13 @@ public class Calculator {
         return a / b;
     }
 
-    // Intentional bug for SonarQube demonstration
-    public int calculateAverage(int total) {
-        int count = 0;
-        return total / count;
+    // Intentional new issue
+    public int calculate(int number) {
+        return calculate(number);
+    }
+
+    // Intentional unused variable
+    public void display() {
+        int result = 100;
     }
 }
