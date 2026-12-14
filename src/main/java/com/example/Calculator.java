@@ -21,13 +21,23 @@ public class Calculator {
         return a / b;
     }
 
-    // Intentional new issue
-    public int calculate(int number) {
-        return calculate(number);
+    public String checkMarks(int marks) {
+        if (marks >= 35) {
+            return "Pass";
+        } else if (marks >= 35) {
+            return "Average";
+        } else {
+            return "Fail";
+        }
     }
 
-    // Intentional unused variable
-    public void display() {
-        int result = 100;
+    public String checkAge(int age) {
+        if (age >= 18) {
+            return "Adult";
+        } else if (age >= 18) {
+            return "Eligible";
+        } else {
+            return "Minor";
+        }
     }
 }
