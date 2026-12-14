@@ -20,4 +20,30 @@ public class Calculator {
         }
         return a / b;
     }
+
+    // Intentionally introduced code smell
+    public boolean isPositive(int number) {
+        if (number > 0) {
+            return true;
+        } else if (number < 0) {
+            return false;
+        } else if (number > 0) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    // Intentionally introduced duplicate code
+    public boolean isPositiveAgain(int number) {
+        if (number > 0) {
+            return true;
+        } else if (number < 0) {
+            return false;
+        } else if (number > 0) {
+            return true;
+        } else {
+            return false;
+        }
+    }
 }

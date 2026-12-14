@@ -1,10 +1,10 @@
 pipeline {
     agent any
 
-  tools {
-    jdk 'jdk-25'
-    maven 'Maven'
-}
+    tools {
+        jdk 'jdk-25'
+        maven 'Maven'
+    }
 
     stages {
         stage('Checkout') {
