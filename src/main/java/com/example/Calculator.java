@@ -21,28 +21,9 @@ public class Calculator {
         return a / b;
     }
 
-    public int badMethod() {
-        String value = null;
-        return value.length();
-    }
-
-    public void unusedMethod() {
-        int unused = 100;
-    }
-
-    public boolean checkNumber(int number) {
-        if (number > 0) {
-            return true;
-        } else if (number > 0) {
-            return true;
-        } else {
-            return false;
-        }
-    }
-
-    public int infiniteLoop() {
-        while (true) {
-            // Intentional infinite loop
-        }
+    // Intentional bug for SonarQube demonstration
+    public int calculateAverage(int total) {
+        int count = 0;
+        return total / count;
     }
 }
